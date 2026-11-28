@@ -3,12 +3,11 @@ import { Link } from 'react-router-dom';
 import * as opti from '@dev_x_mohit/opti-kit';
 import {
   Check, Copy, ArrowRight, ShieldCheck, FileCode2, Scale, Terminal,
-  Sparkles, Layers, ArrowUpRight, Zap,
+  Layers, ArrowUpRight, Zap,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Button } from '../components/ui/Button';
 import { copyToClipboard } from '../lib/copyToClipboard';
-import { InteractiveCanvasGrid } from '../components/ui/InteractiveCanvasGrid';
 import { TOTAL_MODULES_COUNT, TOTAL_UTILITIES_COUNT } from '../lib/moduleMeta';
 import { useToast } from '../components/ui/Toast';
 
@@ -119,36 +118,34 @@ export function HeroSection() {
 
   return (
     <section className="relative overflow-hidden py-14 sm:py-20 lg:py-24 border-b border-[var(--border)] bg-[var(--bg)]">
-      {/* Subtle 2D Interactive Grid */}
-      <InteractiveCanvasGrid />
-
-      {/* Layered Oil-Slick Radial Glows */}
+      {/* Crisp technical drafting grid */}
       <div
-        className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
+        className="pointer-events-none absolute inset-0 opacity-[0.35] dark:opacity-[0.18]"
         aria-hidden="true"
-      >
-        <div className="absolute -top-24 left-1/4 h-[440px] w-[580px] rounded-full bg-[var(--primary)] opacity-[0.09] blur-[110px]" />
-        <div className="absolute bottom-0 right-1/5 h-[320px] w-[420px] rounded-full bg-[var(--success)] opacity-[0.06] blur-[100px]" />
-      </div>
+        style={{
+          backgroundImage:
+            'linear-gradient(to right, var(--border) 1px, transparent 1px), linear-gradient(to bottom, var(--border) 1px, transparent 1px)',
+          backgroundSize: '40px 40px',
+        }}
+      />
 
-      <div className="mx-auto max-w-[1280px] px-4 sm:px-6">
+      <div className="relative mx-auto max-w-[1280px] px-4 sm:px-6">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Column: Editorial Value Prop & Install */}
           <div className="lg:col-span-7 text-center lg:text-left space-y-6">
-            {/* Eyebrow Pills */}
-            <div className="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2">
-              <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[var(--border-strong)] bg-[var(--surface)]/80 backdrop-blur-md text-xs font-mono text-[var(--text)] shadow-xs">
-                <span className="h-2 w-2 rounded-full bg-[var(--success)] animate-pulse" />
-                <span>v1.4.0</span>
-                <span className="text-[var(--text-faint)]">•</span>
-                <span className="text-[var(--primary)]">{TOTAL_MODULES_COUNT} Modules</span>
+            {/* Understated Technical Eyebrow */}
+            <div className="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
+              <span className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--surface)] text-xs font-mono text-[var(--text-muted)]">
+                <span className="text-[var(--text)] font-semibold">v1.4.0</span>
+                <span className="text-[var(--border-strong)]">/</span>
+                <span>{TOTAL_MODULES_COUNT} modules</span>
               </span>
 
               <a
                 href="https://socket.dev/npm/package/@dev_x_mohit/opti-kit"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--success-soft)] text-[var(--success)] text-xs font-medium hover:opacity-90 transition-opacity"
+                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--surface)] text-[var(--success)] text-xs font-mono font-medium hover:border-[var(--border-strong)] transition-colors"
               >
                 <ShieldCheck size={13} />
                 <span>Socket 100/100</span>
@@ -156,20 +153,20 @@ export function HeroSection() {
             </div>
 
             {/* Headline */}
-            <h1 className="text-4xl sm:text-5xl xl:text-[58px] font-bold tracking-[-0.03em] leading-[1.06] text-[var(--text)]">
+            <h1 className="font-[family-name:var(--font-display)] text-4xl sm:text-5xl xl:text-[56px] font-bold tracking-[-0.03em] leading-[1.06] text-[var(--text)]">
               {TOTAL_UTILITIES_COUNT} utilities. 14 KB.{' '}
-              <span className="block mt-1 bg-gradient-to-r from-[var(--primary)] via-[#7AA2FF] to-[var(--success)] bg-clip-text text-transparent">
+              <span className="block mt-1 text-[var(--primary)]">
                 Zero dependencies.
               </span>
             </h1>
 
             {/* Subheadline */}
             <p className="mx-auto lg:mx-0 max-w-[56ch] text-base sm:text-lg text-[var(--text-muted)] leading-relaxed">
-              It's a fast, tree-shakeable TypeScript utility engine with zero runtime dependencies. Swap out Lodash, Ramda, and Moment for one lightweight package, plus an MCP server for AI coding agents.
+              A fast, tree-shakeable TypeScript utility engine with zero runtime dependencies. Replace Lodash, Ramda, and Moment with one lightweight package and a native MCP server.
             </p>
 
-            {/* Sleek Install Terminal */}
-            <div className="mx-auto lg:mx-0 max-w-lg rounded-xl border border-[var(--border-strong)] bg-[var(--surface)]/90 backdrop-blur-md p-1.5 shadow-sm">
+            {/* Clean Install Bar */}
+            <div className="mx-auto lg:mx-0 max-w-lg rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] p-1.5">
               <div className="flex items-center justify-between border-b border-[var(--border)]/70 pb-1.5 px-1.5">
                 <div className="flex items-center gap-1">
                   {installTabs.map((tab, idx) => (
@@ -232,21 +229,14 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Right Column: Oil-Slick Interactive Live Kernel Card */}
+          {/* Right Column: Live Kernel Card */}
           <div className="lg:col-span-5">
-            <div className="relative rounded-2xl border border-[var(--border-strong)] bg-[var(--surface)]/95 backdrop-blur-xl shadow-2xl overflow-hidden">
-              {/* Subtle top accent line */}
-              <div className="h-[2px] w-full bg-gradient-to-r from-[var(--primary)] via-[#7AA2FF] to-[var(--success)]" />
-
-              {/* Window Chrome */}
-              <div className="px-4 py-3 border-b border-[var(--border)] bg-[var(--surface-2)]/60 flex items-center justify-between">
+            <div className="relative rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] shadow-lg overflow-hidden">
+              {/* Technical Header */}
+              <div className="px-4 py-3 border-b border-[var(--border)] bg-[var(--surface-2)] flex items-center justify-between">
                 <div className="flex items-center gap-2">
-                  <div className="flex items-center gap-1.5">
-                    <span className="h-2.5 w-2.5 rounded-full bg-[var(--danger)]/70" />
-                    <span className="h-2.5 w-2.5 rounded-full bg-[var(--warning)]/70" />
-                    <span className="h-2.5 w-2.5 rounded-full bg-[var(--success)]/70" />
-                  </div>
-                  <span className="ml-2 font-mono text-[11px] text-[var(--text-muted)]">
+                  <Terminal size={13} className="text-[var(--primary)]" />
+                  <span className="font-mono text-[11px] font-medium text-[var(--text)]">
                     live-kernel.ts
                   </span>
                 </div>
@@ -294,7 +284,7 @@ export function HeroSection() {
                 >
                   <div className="flex items-center justify-between text-[11px] text-[var(--text-faint)]">
                     <span className="inline-flex items-center gap-1.5">
-                      <Sparkles size={12} className="text-[var(--primary)]" />
+                      <span className="h-1.5 w-1.5 rounded-full bg-[var(--primary)]" />
                       {selectedChip.desc}
                     </span>
                     <Link

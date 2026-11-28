@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Layers, ArrowRight, X, Copy, Check, Code2, Search, Sparkles } from 'lucide-react';
+import { Layers, ArrowRight, X, Copy, Check, Code2, Search } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { featureDomainsData, DomainCategory, FunctionDetail } from '../data/featureDomainsData';
 import { Card } from '../components/ui/Card';
@@ -93,7 +93,7 @@ export function FeatureDomainsSection({ onOpenSearch }: FeatureDomainsProps) {
                     {/* Function Chips */}
                     <div className="mt-5">
                       <div className="text-[11px] font-mono uppercase tracking-wider text-[var(--text-faint)] mb-2 flex items-center gap-1.5">
-                        <Sparkles size={11} className="text-[var(--primary)]" />
+                        <Code2 size={11} className="text-[var(--primary)]" />
                         <span>Interactive Signature Drawer:</span>
                       </div>
                       <div className="flex flex-wrap gap-1.5">

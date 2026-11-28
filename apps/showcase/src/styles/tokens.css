@@ -1,66 +1,66 @@
-/* OptiKit Design Tokens & Color System */
+/* OptiKit Design Tokens & Color System — Swiss Technical Monograph */
 
 :root {
   /* Light theme */
-  --bg: #FFFFFF;
-  --bg-subtle: #F7F8FA;
+  --bg: #FAF9F6;
+  --bg-subtle: #F3F1EC;
   --surface: #FFFFFF;
-  --surface-2: #F1F3F7;
-  --border: #E4E7EC;
-  --border-strong: #CBD0DA;
-  --text: #0F1420;
-  --text-muted: #566074;
-  --text-faint: #7A8397;
-  --primary: #3B5BDB;
-  --primary-hover: #2F4AC0;
-  --primary-soft: rgba(59, 91, 219, 0.08);
-  --success: #0E9F6E;
-  --success-soft: rgba(14, 159, 110, 0.10);
-  --warning: #F5B94A;
+  --surface-2: #ECEAE3;
+  --border: #E2DFD7;
+  --border-strong: #C9C4B8;
+  --text: #141413;
+  --text-muted: #52514D;
+  --text-faint: #787670;
+  --primary: #D9480F;
+  --primary-hover: #B83B0A;
+  --primary-soft: rgba(217, 72, 15, 0.09);
+  --success: #15803D;
+  --success-soft: rgba(21, 128, 61, 0.10);
+  --warning: #D97706;
   --danger: #DC2626;
 
   /* Competitor gray */
-  --competitor-bar: #AEB5C3;
+  --competitor-bar: #A8A59D;
 
   /* Syntax Highlighting (Light) */
-  --syntax-keyword: #7C3AED;
-  --syntax-string: #047857;
+  --syntax-keyword: #B83B0A;
+  --syntax-string: #15803D;
   --syntax-number: #B45309;
-  --syntax-function: #2F4AC0;
-  --syntax-comment: #7A8397;
-  --syntax-punct: #566074;
+  --syntax-function: #1D4ED8;
+  --syntax-comment: #787670;
+  --syntax-punct: #52514D;
 }
 
 .dark,
 :root:not(.light) {
   /* Dark theme (default) */
-  --bg: #0B0D12;
-  --bg-subtle: #0F1218;
-  --surface: #141821;
-  --surface-2: #1A1F2B;
-  --border: #252B38;
-  --border-strong: #343C4D;
-  --text: #E8EAF0;
-  --text-muted: #9AA3B5;
-  --text-faint: #6B7385;
-  --primary: #5B7CFA;
-  --primary-hover: #7490FF;
-  --primary-soft: rgba(91, 124, 250, 0.12);
-  --success: #34D399;
-  --success-soft: rgba(52, 211, 153, 0.12);
-  --warning: #F5B94A;
-  --danger: #F87171;
+  --bg: #0E0F11;
+  --bg-subtle: #131519;
+  --surface: #17191E;
+  --surface-2: #1F2229;
+  --border: #272B33;
+  --border-strong: #373D48;
+  --text: #F2F2F0;
+  --text-muted: #9CA1AB;
+  --text-faint: #6B707B;
+  --primary: #F97316;
+  --primary-hover: #FB923C;
+  --primary-soft: rgba(249, 115, 22, 0.12);
+  --success: #22C55E;
+  --success-soft: rgba(34, 197, 94, 0.12);
+  --warning: #F59E0B;
+  --danger: #EF4444;
 
   /* Competitor gray */
-  --competitor-bar: #4B5263;
+  --competitor-bar: #4B505B;
 
   /* Syntax Highlighting (Dark) */
-  --syntax-keyword: #C4A7FF;
-  --syntax-string: #7EE0A3;
-  --syntax-number: #F5B94A;
-  --syntax-function: #7AA2FF;
-  --syntax-comment: #6B7385;
-  --syntax-punct: #9AA3B5;
+  --syntax-keyword: #FB923C;
+  --syntax-string: #4ADE80;
+  --syntax-number: #FBBF24;
+  --syntax-function: #60A5FA;
+  --syntax-comment: #6B707B;
+  --syntax-punct: #9CA1AB;
 }
 
 /* Base Utility Classes mapped to CSS Variables */

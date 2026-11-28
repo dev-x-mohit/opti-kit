@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { ArrowRight, Check, Copy, ExternalLink } from 'lucide-react';
 import { Button } from '../components/ui/Button';
-import { Badge } from '../components/ui/Badge';
 import { GithubIcon } from '../components/ui/GithubIcon';
 import { copyToClipboard } from '../lib/copyToClipboard';
 
@@ -18,26 +17,18 @@ export function FinalCtaSection() {
   };
 
   return (
-    <section className="relative overflow-hidden py-24 border-b border-[var(--border)] bg-[var(--bg)]">
-      {/* Subtle radial primary glow (max 8% opacity) */}
-      <div
-        className="pointer-events-none absolute inset-0 -z-10 flex items-center justify-center"
-        aria-hidden="true"
-      >
-        <div className="h-[360px] w-[500px] rounded-full bg-[var(--primary)] opacity-[0.06] blur-[80px]" />
-      </div>
-
+    <section className="relative overflow-hidden py-20 border-b border-[var(--border)] bg-[var(--bg-subtle)]">
       <div className="mx-auto max-w-[1200px] px-4 sm:px-6 text-center">
-        <div className="inline-flex mb-4">
-          <Badge variant="primary">Production Stability</Badge>
-        </div>
+        <p className="font-mono text-xs uppercase tracking-widest text-[var(--primary)] mb-3">
+          @dev_x_mohit/opti-kit
+        </p>
 
-        <h2 className="mx-auto max-w-2xl text-3xl sm:text-4xl md:text-5xl font-semibold tracking-[-0.02em] text-[var(--text)]">
+        <h2 className="mx-auto max-w-2xl font-[family-name:var(--font-display)] text-3xl sm:text-4xl md:text-5xl font-bold tracking-[-0.025em] text-[var(--text)]">
           Ship less code. Get more done.
         </h2>
 
         <p className="mx-auto mt-4 max-w-[56ch] text-sm sm:text-base text-[var(--text-muted)] leading-relaxed">
-          You get 1,280+ pure TypeScript utilities, a 14 KB core footprint, and zero dependencies ready for production.
+          {1280}+ pure TypeScript utilities, a 14 KB core footprint, and zero runtime dependencies ready for production.
         </p>
 
         {/* Copyable install command box */}

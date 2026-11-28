@@ -22,53 +22,56 @@ export function OptiKitLogo({
         <svg
           width={size}
           height={size}
-          viewBox="0 0 40 40"
+          viewBox="0 0 36 36"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
-          {/* Rounded Hexagon Icon in primary */}
-          <path
-            d="M 20 2.5 
-               C 20.7 2.5 21.4 2.9 21.8 3.6 
-               L 34.3 10.8 
-               C 35 11.2 35.5 12 35.5 12.9 
-               L 35.5 27.1 
-               C 35.5 28 35 28.8 34.3 29.2 
-               L 21.8 36.4 
-               C 21.4 37.1 20.7 37.5 20 37.5 
-               C 19.3 37.5 18.6 37.1 18.2 36.4 
-               L 5.7 29.2 
-               C 5 28.8 4.5 28 4.5 27.1 
-               L 4.5 12.9 
-               C 4.5 12 5 11.2 5.7 10.8 
-               L 18.2 3.6 
-               C 18.6 2.9 19.3 2.5 20 2.5 Z"
-            stroke="var(--primary)"
-            strokeWidth="2.5"
-            strokeLinejoin="round"
+          {/* Precision Swiss Technical Square Mark */}
+          <rect
+            x="2"
+            y="2"
+            width="32"
+            height="32"
+            rx="7"
             fill="var(--surface)"
+            stroke="var(--border-strong)"
+            strokeWidth="2"
           />
-
-          {/* Centered Code Symbol </> */}
-          <g
+          <path
+            d="M11 12H15V24H11"
             stroke="var(--text)"
-            strokeWidth="2.2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M 14.5 15 L 10.5 20 L 14.5 25" />
-            <path d="M 18.5 26 L 21.5 14" stroke="var(--primary)" />
-            <path d="M 25.5 15 L 29.5 20 L 25.5 25" />
-          </g>
+            strokeWidth="2.4"
+            strokeLinecap="square"
+          />
+          <rect
+            x="17"
+            y="15"
+            width="6"
+            height="6"
+            rx="1"
+            fill="var(--primary)"
+          />
+          <path
+            d="M25 12H21"
+            stroke="var(--text)"
+            strokeWidth="2.4"
+            strokeLinecap="square"
+          />
+          <path
+            d="M25 24H21"
+            stroke="var(--text)"
+            strokeWidth="2.4"
+            strokeLinecap="square"
+          />
         </svg>
       </div>
 
       <div className="flex items-center gap-2">
-        <span className="font-semibold tracking-tight text-[var(--text)] text-lg">
-          Opti<span className="text-[var(--primary)]">Kit</span>
+        <span className="font-[family-name:var(--font-display)] font-bold tracking-tight text-[var(--text)] text-lg">
+          OptiKit
         </span>
         {showVersion && (
-          <span className="font-mono text-[11px] font-medium px-2 py-0.5 rounded-full bg-[var(--surface-2)] text-[var(--text-muted)] border border-[var(--border)]">
+          <span className="font-mono text-[11px] font-medium px-1.5 py-0.5 rounded bg-[var(--surface-2)] text-[var(--text-muted)] border border-[var(--border)]">
             {version}
           </span>
         )}

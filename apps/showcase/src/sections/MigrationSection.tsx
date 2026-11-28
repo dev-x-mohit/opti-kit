@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowLeftRight, Check, X, Sparkles, Sliders } from 'lucide-react';
+import { ArrowLeftRight, Check, X, Sliders } from 'lucide-react';
 import { migrationData, MigrationItem } from '../data/migrationData';
 import { Badge } from '../components/ui/Badge';
 
@@ -48,7 +48,7 @@ export function MigrationSection() {
 
         {/* Savings Badge */}
         <div className="text-center mb-8">
-          <Badge variant="success" icon={<Sparkles size={13} />}>
+          <Badge variant="success" icon={<ArrowLeftRight size={13} />}>
             {activeMigration.savings}
           </Badge>
         </div>
